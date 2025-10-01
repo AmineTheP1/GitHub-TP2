@@ -3,13 +3,6 @@
 A comprehensive web application for managing the complete internship lifecycle at **Société des Boissons Gazeuses du Souss (SBGS)**, the licensed Coca-Cola bottler in Agadir, Morocco. This platform handles everything from application submission to final evaluation and certification.
 
 
-## 🌐 Live Demo
-
-**🚀 Experience the platform live at: [https://stage.amineaichane.com](https://stage.amineaichane.com)**
-
-The platform is fully deployed and operational, showcasing all features including the complete internship management workflow from application submission to final certification.
-
----
 ## 📸 Platform Screenshots
 
 ### 🏠 **Landing Page & Public Interface**
